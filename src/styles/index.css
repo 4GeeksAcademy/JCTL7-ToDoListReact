@@ -1,11 +1,49 @@
-/* 
+.todo-container {
+    width: 100%;
+    max-width: 400px; 
+    border: 1px solid #ccc; 
+}
 
-    You can write your own styles here...
-    
-    
-    ...Or you can use the import command to include 
-    other sylesheets into your bunde as well, e.j:
-    
-    import 'relative/path/to/stylesheet.scss';
+.todo-title {
+    font-size: 50px;
+    color: #b83f45;
+    font-weight: 100;
+}
 
-*/
+.todo-input::placeholder {
+    font-style: italic;
+    color: #ccc;
+}
+.todo-input:focus {
+    box-shadow: none !important;
+}
+
+.todo-item {
+    font-size: 1.1em;
+    padding-right: 15px !important;
+}
+
+.delete-icon {
+    color: #cc9a9a;
+    cursor: pointer;
+    visibility: hidden;
+    opacity: 0;
+    transition: opacity 0.2s ease-in-out;
+}
+
+.todo-item:hover .delete-icon {
+    visibility: visible;
+    opacity: 1;
+}
+
+.empty-message {
+    font-style: italic;
+}
+.todo-item.completed .task-text {
+    text-decoration: line-through;
+    color: #999;
+}
+.todo-item .task-text {
+    transition: color 0.3s;
+    user-select: none;
+}
